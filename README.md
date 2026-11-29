@@ -1,5 +1,12 @@
 # Mudarangadi Transit — Live Bus Timings & Schedule Tracker
 
+## Bus Route Coverage
+
+The application tracks private and express transit across key routes including:
+* **Mudarangadi Hub:** Kuthyar, Shirva, Bantakal, Shankarpura, Katapady, Udupi, Manipal.
+* **Coastal Routes:** Yellur, Paniyoor, Uchila, Kaup, Padubidri, Mulki, Mangalore.
+* **Inland Routes:** Belman, Mundkur, Kinnigoli, Hebri, Moodubelle, Karkala, Kateel.
+
 ---
 
 ## Key Features
@@ -10,15 +17,6 @@
 * **Bookmarking:** Save frequently used bus routes to your local bookmarks (persisted in browser storage).
 * **Digital Bus Pass View:** Interactive modal displaying complete route stops, bus name, departure time, and vehicle identifiers.
 * **Flagged Data Transparency:** Indicates routes sourced from low-clarity timetable boards for community feedback.
-
----
-
-## Bus Route Coverage
-
-The application tracks private and express transit across key routes including:
-* **Mudarangadi Hub:** Kuthyar, Shirva, Bantakal, Shankarpura, Katapady, Udupi, Manipal.
-* **Coastal Routes:** Yellur, Paniyoor, Uchila, Kaup, Padubidri, Mulki, Mangalore.
-* **Inland Routes:** Belman, Mundkur, Kinnigoli, Hebri, Moodubelle, Karkala, Kateel.
 
 ---
 
