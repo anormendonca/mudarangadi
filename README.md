@@ -1,6 +1,5 @@
 # Mudarangadi Transit — Live Bus Timings & Schedule Tracker
 
-**Mudarangadi Transit** is a lightweight, responsive web application designed for commuters in Mudarangadi, Shirva, Kuthyar, Padubidri, Udupi, and surrounding regions in Coastal Karnataka. It provides daily bus schedules, routes, direction filters, dynamic count-downs to upcoming departures, and interactive digital bus pass cards.
 ---
 
 ## Key Features
@@ -11,15 +10,6 @@
 * **Bookmarking:** Save frequently used bus routes to your local bookmarks (persisted in browser storage).
 * **Digital Bus Pass View:** Interactive modal displaying complete route stops, bus name, departure time, and vehicle identifiers.
 * **Flagged Data Transparency:** Indicates routes sourced from low-clarity timetable boards for community feedback.
-
----
-
-## Tech Stack
-
-* **HTML5:** Semantic structural layout.
-* **Tailwind CSS (CDN):** Modern styling, custom color palette, and dark glassmorphism UI.
-* **Vanilla JavaScript (ES6+):** Dynamic search/filter engine, real-time timetable updates, DOM manipulation, and local storage state management.
-* **Google Fonts:** Space Grotesk, JetBrains Mono, and Courier Prime fonts.
 
 ---
 
