@@ -1,5 +1,7 @@
 # Mudarangadi Transit — Live Bus Timings & Schedule Tracker
 
+https://anor.1337.cx/mudarangadi/bus-timings.html
+
 ## Bus Route Coverage
 
 The application tracks private and express transit across key routes including:
